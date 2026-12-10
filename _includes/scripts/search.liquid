@@ -61,12 +61,17 @@
             {
               {%- assign title = p.title | escape | strip -%}
               {%- if p.permalink contains "/blog/" -%}{%- assign url = "/blog/" -%} {%- else -%}{%- assign url = p.url -%}{%- endif -%}
+              {%- if p.redirect and p.redirect != true -%}{%- assign url = p.redirect -%}{%- endif -%}
               id: "nav-{{ title | slugify }}",
               title: "{{ title | truncatewords: 13 }}",
               description: "{{ p.description | strip_html | strip_newlines | escape | strip }}",
               section: "Navigation",
               handler: () => {
-                window.location.href = "{{ url | relative_url }}";
+                {%- if p.nav_new_tab -%}
+                  window.open("{{ url | relative_url }}", "_blank", "noopener");
+                {%- else -%}
+                  window.location.href = "{{ url | relative_url }}";
+                {%- endif -%}
               },
             },
           {%- endif -%}
@@ -575,5 +580,4 @@
       {%- endif -%}
     ];
   </script>
-  <script src="{{ '/assets/js/shortcut-key.js' | relative_url | bust_file_cache }}"></script>
 {% endif %}

@@ -1,14 +1,19 @@
-github_users:
-  - torvalds
-  - alshedivat
-
-repo_description_lines_max: 2
-
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - name: checkedframe
+    description: Lightweight dataframe validation across multiple engines.
+    language: Python
+  - name: rapidstats
+    description: Fast statistical routines for Python, implemented in Rust.
+    language: Python
+  - name: pyethnicity
+    description: Race and ethnicity prediction from names and geographic information.
+    language: Python
+  - name: floof
+    description: A Rust library for fuzzy string matching.
+    language: Rust
+  - name: cli-pybench
+    description: A Python benchmarking framework with pytest-style discovery and syntax.
+    language: Python
+  - name: pyproject
+    description: A command-line tool for setting up Python packages.
+    language: Python

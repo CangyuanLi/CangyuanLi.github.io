@@ -1,7 +1,7 @@
 ---
 layout: page
-title: project 6
-description: a project with no image
+title: Project 6
+description: A project with no image
 img:
 importance: 4
 category: fun

@@ -1,7 +1,7 @@
 ---
 layout: page
-title: project 7
-description: with background image
+title: Project 7
+description: With background image
 img: assets/img/4.jpg
 importance: 1
 category: work

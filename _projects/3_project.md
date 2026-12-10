@@ -1,7 +1,7 @@
 ---
 layout: page
-title: project 3 with very long name
-description: a project that redirects to another website
+title: Project 3 with Very Long Name
+description: A project that redirects to another website
 img: assets/img/7.jpg
 redirect: https://unsplash.com
 importance: 3
